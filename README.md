@@ -28,13 +28,14 @@ available in each release.
 
 ## Update the cask
 
-For each release, update `version` and `sha256` in
+After the GitHub release is published, update `version` and `sha256` in
 [`Casks/gdw-vault.rb`](./Casks/gdw-vault.rb). Use the digest of the published
 ZIP asset, not a local build:
 
 ```sh
-gh api repos/josecruzchavez/gdw-vault/releases/tags/v1.6.2 \
-  --jq '.assets[] | select(.name == "GDW-Vault-1.6.2-universal.zip") | .digest | sub("sha256:"; "")'
+VERSION=1.7.0
+gh api "repos/josecruzchavez/gdw-vault/releases/tags/v$VERSION" \
+  --jq '.assets[] | select(.name | endswith("-universal.zip")) | .digest | sub("sha256:"; "")'
 ```
 
 ## Validate

@@ -20,6 +20,9 @@ jobs:
       - name: Add checked-out tap
         run: brew tap --custom-remote josecruzchavez/gdw-vault "$GITHUB_WORKSPACE"
 
+      - name: Trust checked-out cask
+        run: brew trust --cask josecruzchavez/gdw-vault/gdw-vault
+
       - name: Audit
         run: brew audit --cask --strict josecruzchavez/gdw-vault/gdw-vault
 
