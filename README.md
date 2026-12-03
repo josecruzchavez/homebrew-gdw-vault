@@ -33,7 +33,7 @@ After the GitHub release is published, update `version` and `sha256` in
 ZIP asset, not a local build:
 
 ```sh
-VERSION=1.7.0
+VERSION=1.7.1
 gh api "repos/josecruzchavez/gdw-vault/releases/tags/v$VERSION" \
   --jq '.assets[] | select(.name | endswith("-universal.zip")) | .digest | sub("sha256:"; "")'
 ```

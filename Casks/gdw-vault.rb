@@ -1,6 +1,6 @@
 cask "gdw-vault" do
-  version "1.7.0"
-  sha256 "6b4d9d7106a69f7e845da2d677ac704045bd62ffcac28848e6022c5c3f7c0b47"
+  version "1.7.1"
+  sha256 "a059324b832015795eec248ad1ff4c0c0828d2814117e128fc928022053262a9"
 
   url "https://github.com/josecruzchavez/gdw-vault/releases/download/v#{version}/GDW-Vault-#{version}-universal.zip"
   name "GDW Vault"
