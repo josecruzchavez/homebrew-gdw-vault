@@ -15,7 +15,7 @@ cask "gdw-vault" do
   depends_on macos: :ventura
 
   app "GDW Vault.app"
-  binary "#{appdir}/GDW Vault.app/Contents/MacOS/GDW Vault", target: "gdw-vault"
+  binary "#{appdir}/GDW Vault.app/Contents/Helpers/GDW Vault MCP.app/Contents/MacOS/GDW Vault MCP", target: "gdw-vault"
 
   postflight_steps do
     run "/bin/bash", args: [
